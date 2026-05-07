@@ -1,0 +1,1 @@
+i want create a basic small ai agent. jeta sudhu matro chat korte pare and kisu basic question er ans dte pare ..basic kisu calculation korte pare. its must be up to date. like obssoi ajker diner latest information dear khomota rakhte hobe and ajker date ki etc esb. use ollama and langchain. and must suggesst me a usefulname for this project
